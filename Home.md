@@ -2,4 +2,4 @@ Welcome to the LenSki wiki!
 
 # [[Graphics]]
 
-# [[External APIs]]
+# [[Possible External APIs]]
