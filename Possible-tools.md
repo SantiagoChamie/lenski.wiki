@@ -7,3 +7,13 @@
 
 * [Libre translate (free unlimited)](https://libretranslate.com/?source=auto&target=es&q=)
 * [Deepl (500.000 characters per month)](https://developers.deepl.com/docs)
+
+# Lemmatizers
+|    Library   |      Languages     |  Accuracy |  Speed | Complexity |
+|:------------:|:------------------:|:---------:|:------:|:----------:|
+| spaCy        | Multilingual (20+) | High      | Fast   | Easy       |
+| NLTK         | English            | Medium    | Fast   | Easy       |
+| TextBlob     | English, French    | Medium    | Medium | Very Easy  |
+| Pattern      | EN, ES, FR, IT, DE | Medium    | Fast   | Easy       |
+| Stanza       | Multilingual (70+) | Very High | Slower | Moderate   |
+| Transformers | Multilingual       | Very High | Slow   | Complex    |
