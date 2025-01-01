@@ -8,6 +8,9 @@
 * [Libre translate (free unlimited)](https://libretranslate.com/?source=auto&target=es&q=)
 * [Deepl (500.000 characters per month)](https://developers.deepl.com/docs)
 
+# QoL
+* [DartPY](https://pub.dev/packages/dartpy)
+
 # Lemmatizers
 |    Library   |      Languages     |  Accuracy |  Speed | Complexity |
 |:------------:|:------------------:|:---------:|:------:|:----------:|
