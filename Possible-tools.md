@@ -18,5 +18,5 @@
 | NLTK         | English            | Medium    | Fast   | Easy       |
 | TextBlob     | English, French    | Medium    | Medium | Very Easy  |
 | Pattern      | EN, ES, FR, IT, DE | Medium    | Fast   | Easy       |
-| Stanza       | Multilingual (70+) | Very High | Slower | Moderate   |
+| **Stanza       **| Multilingual (70+) | Very High | Slower | Moderate   |
 | Transformers | Multilingual       | Very High | Slow   | Complex    |
