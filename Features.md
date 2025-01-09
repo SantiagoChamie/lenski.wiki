@@ -14,6 +14,7 @@
 * Configure a course to have a target amount of words or conjugations learned
 * Select the base language and target language for a course
 * Select the course intensity
+* Change the flag displayed for the course
 * Change any setting of the course after its creation
 * Display the estimated time in days to complete the course
 * Display the estimated time per day to complete the course
