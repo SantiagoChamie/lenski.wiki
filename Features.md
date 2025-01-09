@@ -5,6 +5,7 @@
 * Suspend a course, it will not appear in the home page, unless the user decides to resume the course
 * Display the type of course in the course's banner
 * Change the courses's display type (grid, list, etc.)
+* Hide a course from you profile so that only the user can see it
 
 ## Courses
 * Create a new language learning course for a beginner learner
@@ -18,21 +19,25 @@
 * Display the estimated time per day to complete the course
 * Create a new course from English to Spanish
 * Create a new course from Spanish to English
+* Download a course's data to enable offline access
 
 ## Lessons
-* Create a new lesson automatically
+* Create a new daily lesson automatically
 * Create a new lesson from a sample text
 * Set the number of words to learn in the lesson (advanced settings)
-* ?
+* Toggle the 'high concentration mode' that removes possible distractions
 
 ## User profile
 * Show achievements based on the users' learned words
 * Show achievements based on the users' learned conjugations
 * Change the app's base language
 * Create a profile to store basic information in the cloud
+* Add other profiles as friends and see their progress
+* 
 
 ## Tutorials
 * Show a tutorial for the main screen
 * Show a tutorial for the course screen
 * Show a tutorial for the lesson screen
+* etc. ?
 
