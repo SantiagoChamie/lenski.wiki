@@ -12,8 +12,9 @@
 * Create a new language learning course for an intermediate or advanced learner
 * Configure a course to include writting, reading, speaking or listening
 * Configure a course to have a target amount of words or conjugations learned
+* Configure a course to have a target international level
 * Select the base language and target language for a course
-* Select the course intensity
+* Select the course intensity ?
 * Change the flag displayed for the course
 * Change any setting of the course after its creation
 * Display the estimated time in days to complete the course
