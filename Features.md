@@ -27,6 +27,7 @@
 * Create a new lesson from a sample text
 * Set the number of words to learn in the lesson (advanced settings)
 * Toggle the 'high concentration mode' that removes possible distractions
+* Create a lesson from a catalogue of copyright free texts.
 
 ## User profile
 * Show achievements based on the users' learned words
