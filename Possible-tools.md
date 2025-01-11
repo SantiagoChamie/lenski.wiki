@@ -1,3 +1,8 @@
+# Word frequency lists
+* [Wiktionary](https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists)
+* [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/en/download/)
+* [FrequencyWords](https://github.com/hermitdave/FrequencyWords/tree/master)
+
 # Word translators
 
 * [Azure](https://learn.microsoft.com/en-us/azure/ai-services/translator/reference/v3-0-dictionary-lookup)
