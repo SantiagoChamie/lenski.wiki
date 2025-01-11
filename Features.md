@@ -6,6 +6,8 @@
 * Display the type of course in the course's banner
 * Change the courses's display type (grid, list, etc.)
 * Hide a course from you profile so that only the user can see it
+* Export the user's progress to import in another device
+* Import the user's progress from another device
 
 ## Courses
 * Create a new language learning course for a beginner learner
@@ -30,13 +32,12 @@
 * Toggle the 'high concentration mode' that removes possible distractions
 * Create a lesson from a catalogue of copyright free texts.
 
-## User profile
+## User profile ?
 * Show achievements based on the users' learned words
 * Show achievements based on the users' learned conjugations
 * Change the app's base language
 * Create a profile to store basic information in the cloud
 * Add other profiles as friends and see their progress
-* 
 
 ## Tutorials
 * Show a tutorial for the main screen
