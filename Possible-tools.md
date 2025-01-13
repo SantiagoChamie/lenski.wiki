@@ -3,6 +3,9 @@
 * [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/en/download/)
 * [FrequencyWords](https://github.com/hermitdave/FrequencyWords/tree/master)
 
+# Sentence source
+* [Wikipedia API](https://api.wikimedia.org/wiki/Getting_started_with_Wikimedia_APIs)
+
 # Word translators
 
 * [Azure](https://learn.microsoft.com/en-us/azure/ai-services/translator/reference/v3-0-dictionary-lookup)
