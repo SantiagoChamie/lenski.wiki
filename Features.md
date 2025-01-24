@@ -31,6 +31,10 @@
 * Set the number of words to learn in the lesson (advanced settings)
 * Toggle the 'high concentration mode' that removes possible distractions
 * Create a lesson from a catalogue of copyright free texts.
+* Add a new word and its meaning to the pile.
+* Review the words from the pile.
+* Display a sentence from the base text.
+* Highlight a word to see its meaning and translation.
 
 ## User profile ?
 * Show achievements based on the users' learned words
