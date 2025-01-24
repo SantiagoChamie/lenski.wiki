@@ -9,4 +9,7 @@
 
 ## Lecciones
 * Como usuario, quiero poder crear una lección con un texto libre, para estar más interesado en el contenido que estoy aprendiendo.
-* Como ???
+* Como usuario, quiero poder crear una lección sin un texto base, para poder empezar a estudiar lo más rápido posible.
+* Como usuario, quiero poder añadir una palabra o frase que no conozco a la pila de aprendizaje.
+* Como usuario, quiero poder repasar las palabras dentro de la pila de aprendizaje.
+* Como usuario, quiero poder buscar la traducción de una frase o palabra, para aprender su significado.
