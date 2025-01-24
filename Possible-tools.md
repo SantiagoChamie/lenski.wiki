@@ -10,6 +10,7 @@
 
 * [Azure](https://learn.microsoft.com/en-us/azure/ai-services/translator/reference/v3-0-dictionary-lookup)
 * [WikiDict](https://www.wikdict.com/page/download)
+* [DeepL](https://developers.deepl.com/docs/api-reference/translate)
 
 # Sentence translation
 
