@@ -36,6 +36,7 @@
 * Display a sentence from the base text.
 * Highlight a word to see its meaning and translation.
 * Write unknown and known words in different colors.
+* Switch between displaying only one sentence, to multiples with a toggle
 
 ## User profile ?
 * Show achievements based on the users' learned words
