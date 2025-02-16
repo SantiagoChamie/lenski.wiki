@@ -20,6 +20,9 @@
 # QoL
 * [dartpy](https://pub.dev/packages/dartpy)
 
+# Voice API
+* https://play.ht/pricing/?planType=api
+
 # Lemmatizers
 |    Library   |      Languages     |  Accuracy |  Speed | Complexity |
 |:------------:|:------------------:|:---------:|:------:|:----------:|
