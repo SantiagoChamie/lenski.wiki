@@ -22,6 +22,9 @@
 
 # Voice API
 * https://play.ht/pricing/?planType=api
+* https://luvvoice.com/pricing
+* https://elevenlabs.io/pricing
+
 
 # Lemmatizers
 |    Library   |      Languages     |  Accuracy |  Speed | Complexity |
